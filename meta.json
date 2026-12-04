@@ -1,0 +1,21 @@
+{
+  "builtAt": "2026-12-04T04:29:38.514107859Z",
+  "mihomo": "v1.19.33",
+  "upstreams": {
+    "hxehex/russia-mobile-internet-whitelist": "fad3653ebd4b212643774a4d10af3eb33838e4ff",
+    "escapingworm/russia-whitelist": "2bb6c0788f21986b7928d986ea2577c6ebc11b36",
+    "MetaCubeX/meta-rules-dat": "153578760b18c9f01ad2e60ec98c59534c88c98e"
+  },
+  "domains": {
+    "output": 910,
+    "invalid": 0
+  },
+  "ipcidr": {
+    "output": 4250,
+    "invalid": 0,
+    "full": 3616,
+    "trimmed": 397,
+    "dropped": 26284,
+    "topDropped": ["7.64.0.0/12", "7.80.0.0/13", "7.168.0.0/13", "7.176.0.0/13", "7.20.0.0/14", "7.48.0.0/14", "7.104.0.0/14", "7.120.0.0/14", "7.132.0.0/14", "7.164.0.0/14"]
+  }
+}
